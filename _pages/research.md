@@ -8,7 +8,10 @@ nav_order: 4
 ---
 
 <section class="research-hero">
-  <p class="research-eyebrow">Enterprise Decision Intelligence Lab (EDIL)</p>
+  <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem;">
+    <img src="{{ '/assets/img/edil-logo.svg' | relative_url | bust_file_cache }}" alt="EDIL geometric E logo" width="88" height="88" style="display: block; flex-shrink: 0; border-radius: 10px;">
+    <p class="research-eyebrow" style="margin: 0;">Enterprise Decision Intelligence Lab (EDIL)</p>
+  </div>
   <h2>Researching how enterprises turn uncertain technical, operational, and market signals into better decisions.</h2>
   <p>
     The lab connects decision science, system simulation, financial technology, and computational learning
