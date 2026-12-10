@@ -14,7 +14,7 @@ nav_order: 4
   </div>
   <h2>Researching how enterprises turn uncertain technical, operational, and market signals into better decisions.</h2>
   <p>
-    The lab connects decision science, system simulation, financial technology, and computational learning
+    The lab connects decision science and operations research, system simulation, financial technology, and computational learning
     to support evidence-based governance for automation, service innovation, product strategy, and
     risk-aware enterprise transformation.
   </p>
@@ -23,8 +23,8 @@ nav_order: 4
 
 <section class="research-domains" aria-label="Research domains">
   <div>
-    <h3>Decision Science</h3>
-    <p>Multi-criteria decision analysis, prioritization models, and governance frameworks for complex product, process, and platform choices.</p>
+    <h3>Decision Science &amp; Operations Research</h3>
+    <p>Mathematical optimization, multi-criteria decision analysis, stochastic decision models, resource allocation, and governance frameworks for complex product, process, and platform choices.</p>
   </div>
   <div>
     <h3>Simulation</h3>
