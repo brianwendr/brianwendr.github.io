@@ -19,7 +19,9 @@ social: true
 
 I help organizations translate technology, data, and operational complexity into clearer strategic and governance decisions. My work sits at the intersection of semiconductor and communication engineering, product and program governance, statistical computing, mathematical modeling, and prescriptive analytics.
 
-Currently, I serve as a **Senior Program Manager/Technical Manager at MediaTek Inc.** and an **Assistant Professor at National Taipei University**. This dual perspective keeps my work grounded in both execution and analysis: how technical roadmaps become products, how cross-functional teams manage risk, and how structured evidence can support better long-term decisions.
+Currently, I serve as a **Senior Program Manager/Technical Manager at MediaTek Inc.** and an **Adjunct Assistant Professor at National Taipei University**. This dual perspective keeps my work grounded in both execution and analysis: how technical roadmaps become products, how cross-functional teams manage risk, and how structured evidence can support better long-term decisions.
+
+I also serve as the **Founder & Research Lead of [Enterprise Decision Intelligence Lab (EDIL)]({{ '/research/' | relative_url }})**, an independent research and mentorship initiative focused on decision science, operations research, simulation, financial technology, and computational learning.
 
 <div class="advisory-callout">
   <p class="eyebrow">Technology × Data × Governance</p>
