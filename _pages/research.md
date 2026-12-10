@@ -1,20 +1,21 @@
 ---
 layout: page
 permalink: /research/
-title: Research
-description: Enterprise Decision Intelligence Lab research themes and frameworks.
+title: Research Lab
+description: Enterprise Decision Intelligence Lab — independent research, mentorship, and collaboration.
 nav: true
 nav_order: 4
 ---
 
 <section class="research-hero">
-  <p class="research-eyebrow">Enterprise Decision Intelligence Lab</p>
+  <p class="research-eyebrow">Enterprise Decision Intelligence Lab (EDIL)</p>
   <h2>Researching how enterprises turn uncertain technical, operational, and market signals into better decisions.</h2>
   <p>
     The lab connects decision science, system simulation, financial technology, and computational learning
     to support evidence-based governance for automation, service innovation, product strategy, and
     risk-aware enterprise transformation.
   </p>
+  <p>EDIL is an independent research and mentorship initiative founded and led by Yen-Chun Wen.</p>
 </section>
 
 <section class="research-domains" aria-label="Research domains">
@@ -97,5 +98,38 @@ nav_order: 4
     integrate decision science and computational learning into simulation-based governance systems that can
     evaluate innovation, reliability, market risk, and digital transformation strategy before organizations commit
     major resources.
+  </p>
+</section>
+
+## Mentorship & Collaboration
+
+<section class="research-note">
+  <h3>Student Mentorship</h3>
+  <p>
+    Students interested in applying analytical methods to practical problems are welcome to discuss
+    potential projects, including data analytics, artificial intelligence, business case competitions,
+    decision modelling, and applied optimisation. Projects may focus on practical learning, prototypes,
+    or competition preparation; academic publication is not a requirement.
+  </p>
+  <h3>Academic Collaboration</h3>
+  <p>
+    EDIL welcomes enquiries from researchers and educators interested in collaborative research,
+    interdisciplinary projects, and potential joint student mentorship. Formal thesis supervision and
+    institutional arrangements are subject to the relevant university requirements and approvals.
+  </p>
+  <p>
+    Participation is voluntary and independent of course assessment. Prospective students and
+    collaborators are welcome to get in touch through the contact details on this personal website
+    to discuss potential opportunities, subject to availability and applicable institutional policies.
+  </p>
+</section>
+
+<section class="research-note">
+  <h3>Lab Leadership &amp; Status</h3>
+  <p><strong>Yen-Chun Wen, PhD</strong> — Founder &amp; Research Lead</p>
+  <p>
+    EDIL is an independent academic research and mentorship initiative. It is not an officially
+    established research unit of National Taipei University or of any employer, and does not
+    represent or imply institutional sponsorship or endorsement.
   </p>
 </section>
