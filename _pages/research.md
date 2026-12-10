@@ -7,11 +7,36 @@ nav: true
 nav_order: 4
 ---
 
-<section class="research-hero">
-  <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem;">
-    <img src="{{ '/assets/img/edil-logo.svg' | relative_url | bust_file_cache }}" alt="EDIL geometric E logo" width="88" height="88" style="display: block; flex-shrink: 0; border-radius: 10px;">
-    <p class="research-eyebrow" style="margin: 0;">Enterprise Decision Intelligence Lab (EDIL)</p>
-  </div>
+<style>
+.edil-overview { margin: .7rem 0 1.5rem; font-family: Calibri, Carlito, Arial, sans-serif; }
+.edil-overview a { display: block; overflow: hidden; border: 1px solid #c7d0d8; border-radius: 5px; background: #fff; }
+.edil-overview img { display: block; width: 100%; height: auto; }
+.edil-overview figcaption { margin-top: .45rem; text-align: right; color: var(--global-text-color-light); font-size: .85rem; }
+.post article .edil-intro { margin: 0 0 1.3rem; padding: .3rem 0 .2rem; background: transparent; border: 0; }
+.post article .edil-intro h2 { font-family: Calibri, Carlito, Arial, sans-serif; font-size: clamp(1.35rem, 3vw, 1.8rem); font-weight: 700; line-height: 1.25; margin: 0 0 .7rem; }
+.edil-intro p { margin-bottom: .65rem; }
+.edil-overview ~ .research-domains { gap: .8rem; margin-top: 1rem; margin-bottom: 2rem; }
+.edil-overview ~ .research-domains > div { border-top: 3px solid #092f58; border-radius: 4px; }
+.edil-overview ~ .research-domains h3 { font-family: Calibri, Carlito, Arial, sans-serif; font-weight: 700; font-size: 1.1rem; }
+.edil-overview ~ .research-paper { gap: 1.25rem; margin-top: 1.25rem; padding-bottom: 1.5rem; }
+.edil-overview ~ .research-paper h3, .edil-overview ~ .research-note h3 { font-family: Calibri, Carlito, Arial, sans-serif; font-weight: 700; }
+.edil-overview ~ .research-note { border-left-color: #7890a3; }
+@media (max-width: 575px) {
+  .edil-overview { margin-bottom: 1.05rem; }
+  .edil-overview figcaption { text-align: left; }
+  .edil-overview ~ .research-domains { gap: .65rem; }
+  .edil-overview ~ .research-paper { gap: .9rem; }
+}
+</style>
+
+<figure class="edil-overview">
+  <a href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" aria-label="Open full-size EDIL research overview">
+    <img src="{{ '/assets/img/edil-research-overview.svg' | relative_url | bust_file_cache }}" alt="EDIL research overview: decision science and operations research, simulation, FinTech, and computational learning support enterprise governance, resource allocation, operational resilience, and risk management." width="1200" height="676">
+  </a>
+  <figcaption><a href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" style="display:inline; border:0; background:transparent;">View full-size research overview</a></figcaption>
+</figure>
+
+<section class="research-hero edil-intro">
   <h2>Researching how enterprises turn uncertain technical, operational, and market signals into better decisions.</h2>
   <p>
     The lab connects decision science and operations research, system simulation, financial technology, and computational learning
