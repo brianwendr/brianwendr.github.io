@@ -69,6 +69,16 @@ For executives and boards, the most valuable contribution is not a single specia
 - **Strategic connection:** understanding how technology investments, product cadence, and organizational coordination shape long-term competitiveness.
 - **Analytical depth:** using research training and cross-domain experience to provide disciplined, restrained, and evidence-based viewpoints.
 
+## Research & Strategic Collaboration {#research-strategic-collaboration}
+
+I welcome professional and academic dialogue at the intersection of technology, analytical research, and long-term enterprise decision-making. Areas of mutual interest include:
+
+- **Academic Collaboration:** joint research and publications in decision science, mathematical optimisation, system resilience, simulation, and AI-enabled decision-making. See the [Research Lab]({{ '/research/' | relative_url }}) for research directions.
+- **Industry Collaboration:** discussion of applied research, technology assessment, data-driven operational decisions, resource allocation, and reliability challenges in technology-intensive organisations.
+- **Strategic Advisory & Board Governance:** exchange of perspectives on corporate strategy, technology investment, innovation risk, and long-term value creation, including exploratory discussions about potential advisory and independent director opportunities.
+
+Any formal collaboration or external appointment would be considered individually, subject to availability, applicable policies, conflict-of-interest requirements, and necessary approvals.
+
 ## Contact
 
-For strategy planning, technology evaluation, risk identification, analytics, and governance advisory conversations, please contact me at [brianwen@mail.ntpu.edu.tw](mailto:brianwen@mail.ntpu.edu.tw) or connect via [LinkedIn](https://www.linkedin.com/in/brian-wen-331324121/).
+For academic, industry, and strategic governance enquiries, please contact me at [brianwen@mail.ntpu.edu.tw](mailto:brianwen@mail.ntpu.edu.tw) or connect via [LinkedIn](https://www.linkedin.com/in/brian-wen-331324121/).

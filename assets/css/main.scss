@@ -766,8 +766,8 @@ footer.sticky-bottom {
  
 // Academic site refinements: responsive layout and restrained interaction.
 @media (min-width: 768px) {
-  .post .profile.float-right { width: 29%; max-width: 270px; margin: .15rem 0 1.25rem 1.65rem; }
-  .post .profile.float-left { width: 29%; max-width: 270px; margin: .15rem 1.65rem 1.25rem 0; }
+  .post .profile.float-right { float: right !important; width: 29%; max-width: 270px; margin: .15rem 0 1.25rem 1.65rem; }
+  .post .profile.float-left { float: left !important; width: 29%; max-width: 270px; margin: .15rem 1.65rem 1.25rem 0; }
 }
 .post .profile figure { margin-bottom: .55rem; }
 .post .profile img { box-shadow: none !important; border: 1px solid var(--global-divider-color); }
@@ -809,9 +809,10 @@ footer.sticky-bottom {
 .diagram-viewport img { display: block; width: 100%; height: auto; max-height: 74vh; object-fit: contain; margin: auto; }
 .diagram-viewport.is-expanded img { width: 160%; min-width: 1000px; max-width: none; max-height: none; }
 @media (max-width: 767px) {
-  .post .profile.float-right, .post .profile.float-left { float: none !important; width: 100%; max-width: 100%; margin: 0 auto 1.25rem; }
-  .post .profile figure { max-width: 15.5rem; margin-inline: auto; }
-  .post .profile .more-info { text-align: center; }
+  .post .profile.float-right { float: right !important; width: 34%; max-width: 180px; margin: .15rem 0 .85rem .9rem; }
+  .post .profile.float-left { float: left !important; width: 34%; max-width: 180px; margin: .15rem .9rem .85rem 0; }
+  .post .profile figure { width: 100%; max-width: 100%; margin-inline: 0; }
+  .post .profile .more-info { overflow-wrap: anywhere; }
   .post-title:has(.post-title-zh) { white-space: normal; overflow-wrap: anywhere; }
   .post-title-en, .post-title-zh { white-space: normal; }
   .post article .advisory-callout, .post article .research-note { margin-top: 1.35rem; padding: 1rem; }

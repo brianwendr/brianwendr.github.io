@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Teaching philosophy, undergraduate research mentorship, courses and teaching materials.
+description: Teaching philosophy, undergraduate and postgraduate research mentorship, courses and teaching materials.
 nav: true
 nav_order: 5
 ---
@@ -17,9 +17,9 @@ nav_order: 5
     hands-on analysis, and project-based learning, students develop both practical skills
     and the ability to exercise independent judgement.
   </p>
-  <h2>Undergraduate Research Mentorship</h2>
+  <h2>Undergraduate / Postgraduate Research Mentorship</h2>
   <p>
-    Students interested in exploring research beyond coursework may discuss self-directed
+    Undergraduate and postgraduate students interested in exploring research beyond coursework may discuss self-directed
     projects in data analytics, decision science, applied optimisation, and related areas.
     My approach is to guide problem formulation, research design, analysis, and academic
     writing while keeping students responsible for their own work and contributions.

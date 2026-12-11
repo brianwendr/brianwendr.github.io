@@ -134,7 +134,7 @@ nav_order: 4
 <section class="research-note">
   <h3>Student Mentorship</h3>
   <p>
-    Students interested in applying analytical methods to practical problems are welcome to discuss
+    Undergraduate and postgraduate students interested in applying analytical methods to practical problems are welcome to discuss
     potential projects, including data analytics, artificial intelligence, business case competitions,
     decision modelling, and applied optimisation. Projects may focus on practical learning, prototypes,
     or competition preparation; academic publication is not a requirement.
@@ -142,13 +142,15 @@ nav_order: 4
   <h3>Academic Collaboration</h3>
   <p>
     EDIL welcomes enquiries from researchers and educators interested in collaborative research,
-    interdisciplinary projects, and potential joint student mentorship. Formal thesis supervision and
+    interdisciplinary projects, and potential joint student mentorship. Areas of interest include structural optimisation,
+    resilient intelligent systems, and AI-supported enterprise decision-making. Formal thesis supervision and
     institutional arrangements are subject to the relevant university requirements and approvals.
   </p>
   <p>
     Participation is voluntary and independent of course assessment. Prospective students and
     collaborators are welcome to get in touch through the contact details on this personal website
     to discuss potential opportunities, subject to availability and applicable institutional policies.
+    For industry and strategic governance enquiries, see <a href="{{ '/' | relative_url }}#research-strategic-collaboration">Research &amp; Strategic Collaboration</a>.
   </p>
 </section>
 
