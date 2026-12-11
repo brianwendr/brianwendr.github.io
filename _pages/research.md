@@ -30,10 +30,10 @@ nav_order: 4
 </style>
 
 <figure class="edil-overview">
-  <a href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" aria-label="Open full-size EDIL research overview">
+  <a class="diagram-open" href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" aria-label="Enlarge EDIL research overview">
     <img src="{{ '/assets/img/edil-research-overview.svg' | relative_url | bust_file_cache }}" alt="EDIL research overview: decision science and operations research, simulation, FinTech, and computational learning support enterprise governance, resource allocation, operational resilience, and risk management." width="1200" height="676">
   </a>
-  <figcaption><a href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" style="display:inline; border:0; background:transparent;">View full-size research overview</a></figcaption>
+  <figcaption><a class="diagram-open diagram-hint" href="{{ '/assets/img/edil-research-overview.svg' | relative_url }}" aria-label="Enlarge EDIL research overview">View full-size research overview</a></figcaption>
 </figure>
 
 <section class="research-hero edil-intro">
@@ -88,8 +88,8 @@ nav_order: 4
     </ul>
   </div>
   <figure class="research-figure">
-    <img src="{{ '/assets/img/research-pdr-framework.svg' | relative_url | bust_file_cache }}" alt="Service dependency recovery framework linking service graphs, recovery certificates, and repair decisions">
-    <figcaption>Service dependency recovery through certificate-based optimization.</figcaption>
+    <a class="diagram-open" href="{{ '/assets/img/research-pdr-framework.svg' | relative_url }}" aria-label="Enlarge Service dependency recovery framework linking service graphs, recovery certificates, and repair decisions"><img src="{{ '/assets/img/research-pdr-framework.svg' | relative_url | bust_file_cache }}" alt="Service dependency recovery framework linking service graphs, recovery certificates, and repair decisions"></a>
+    <figcaption>Service dependency recovery through certificate-based optimization.<br><a class="diagram-open diagram-hint" href="{{ '/assets/img/research-pdr-framework.svg' | relative_url }}" aria-label="Enlarge Service dependency recovery framework linking service graphs, recovery certificates, and repair decisions">View full-size diagram</a></figcaption>
   </figure>
 </div>
 
@@ -113,8 +113,8 @@ nav_order: 4
     </ul>
   </div>
   <figure class="research-figure">
-    <img src="{{ '/assets/img/research-automation-framework.svg' | relative_url | bust_file_cache }}" alt="Automation research framework linking operational data, TOPSIS ranking, learning, and reliability analysis">
-    <figcaption>TOPSIS design comparison and microservice quality assessment for automation.</figcaption>
+    <a class="diagram-open" href="{{ '/assets/img/research-automation-framework.svg' | relative_url }}" aria-label="Enlarge Automation research framework linking operational data, TOPSIS ranking, learning, and reliability analysis"><img src="{{ '/assets/img/research-automation-framework.svg' | relative_url | bust_file_cache }}" alt="Automation research framework linking operational data, TOPSIS ranking, learning, and reliability analysis"></a>
+    <figcaption>TOPSIS design comparison and microservice quality assessment for automation.<br><a class="diagram-open diagram-hint" href="{{ '/assets/img/research-automation-framework.svg' | relative_url }}" aria-label="Enlarge Automation research framework linking operational data, TOPSIS ranking, learning, and reliability analysis">View full-size diagram</a></figcaption>
   </figure>
 </div>
 
@@ -151,3 +151,68 @@ nav_order: 4
     to discuss potential opportunities, subject to availability and applicable institutional policies.
   </p>
 </section>
+
+<dialog id="diagram-dialog" class="diagram-dialog" aria-labelledby="diagram-title">
+  <div class="diagram-toolbar">
+    <strong id="diagram-title">Research diagram</strong>
+    <button type="button" id="diagram-expand" aria-pressed="false">Zoom in</button>
+    <a id="diagram-original" href="#" target="_blank" rel="noopener">Open original</a>
+    <button type="button" id="diagram-close" autofocus>Close</button>
+  </div>
+  <div id="diagram-viewport" class="diagram-viewport"><img id="diagram-image" alt=""></div>
+</dialog>
+
+<script>
+(function () {
+  var dialog = document.getElementById('diagram-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  var viewport = document.getElementById('diagram-viewport');
+  var image = document.getElementById('diagram-image');
+  var title = document.getElementById('diagram-title');
+  var expand = document.getElementById('diagram-expand');
+  var original = document.getElementById('diagram-original');
+  var opener = null;
+  var expanded = false;
+  function resetZoom() {
+    expanded = false;
+    viewport.classList.remove('is-expanded');
+    expand.textContent = 'Zoom in';
+    expand.setAttribute('aria-pressed', 'false');
+    viewport.scrollTop = 0;
+    viewport.scrollLeft = 0;
+  }
+  document.querySelectorAll('a.diagram-open').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      var figure = link.closest('figure');
+      var thumbnail = figure && figure.querySelector('img');
+      image.alt = thumbnail ? thumbnail.alt : 'Research diagram';
+      title.textContent = figure && figure.classList.contains('edil-overview') ? 'EDIL Research Overview' : 'Research Framework';
+      image.src = thumbnail ? thumbnail.src : link.href;
+      original.href = link.href;
+      resetZoom();
+      dialog.showModal();
+    });
+  });
+  expand.addEventListener('click', function () {
+    expanded = !expanded;
+    viewport.classList.toggle('is-expanded', expanded);
+    expand.textContent = expanded ? 'Fit to screen' : 'Zoom in';
+    expand.setAttribute('aria-pressed', String(expanded));
+    if (!expanded) { viewport.scrollTop = 0; viewport.scrollLeft = 0; }
+  });
+  document.getElementById('diagram-close').addEventListener('click', function () { dialog.close(); });
+  dialog.addEventListener('click', function (event) {
+    if (event.target !== dialog) return;
+    var rect = dialog.getBoundingClientRect();
+    if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+  });
+  dialog.addEventListener('close', function () {
+    resetZoom();
+    image.removeAttribute('src');
+    if (opener) opener.focus();
+  });
+})();
+</script>
