@@ -151,13 +151,3 @@ nav_order: 4
     to discuss potential opportunities, subject to availability and applicable institutional policies.
   </p>
 </section>
-
-<section class="research-note">
-  <h3>Lab Leadership &amp; Status</h3>
-  <p><strong>Yen-Chun Wen, PhD</strong> — Founder &amp; Research Lead</p>
-  <p>
-    EDIL is an independent academic research and mentorship initiative. It is not an officially
-    established research unit of National Taipei University or of any employer, and does not
-    represent or imply institutional sponsorship or endorsement.
-  </p>
-</section>
