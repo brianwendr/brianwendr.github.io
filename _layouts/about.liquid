@@ -20,7 +20,7 @@ layout: default
     {% if page.subtitle_lines %}
       <div class="title-affiliations">
         {% for line in page.subtitle_lines %}
-          <div>{{ line }}</div>
+          <div>{{ line | replace: 'MediaTek Inc.', 'MediaTek&nbsp;Inc.' }}</div>
         {% endfor %}
       </div>
       <script>
@@ -29,14 +29,24 @@ layout: default
           var mobile = window.matchMedia('(max-width: 767px)');
           function fitAffiliations() {
             group.style.removeProperty('font-size');
+            group.classList.remove('is-fitting');
             if (!mobile.matches || !group.clientWidth) return;
+            group.classList.add('is-fitting');
             var size = parseFloat(getComputedStyle(group).fontSize);
-            var widest = 0;
-            Array.prototype.forEach.call(group.children, function (line) {
-              widest = Math.max(widest, line.scrollWidth);
-            });
-            if (widest > group.clientWidth) {
-              group.style.fontSize = (size * (group.clientWidth - 2) / widest) + 'px';
+            var minimum = size * 0.9;
+            var available = group.clientWidth;
+            function widestLine() {
+              return Array.prototype.reduce.call(group.children, function (width, line) {
+                return Math.max(width, line.scrollWidth);
+              }, 0);
+            }
+            var widest = widestLine();
+            if (widest > available) {
+              group.style.fontSize = Math.max(minimum, size * (available - 2) / widest) + 'px';
+              if (widestLine() > available) {
+                group.style.fontSize = minimum + 'px';
+                group.classList.remove('is-fitting');
+              }
             }
           }
           fitAffiliations();
