@@ -762,3 +762,70 @@ footer.sticky-bottom {
   }
   .social .contact-icons { font-size: 2rem; }
 }
+
+ 
+// Academic site refinements: responsive layout and restrained interaction.
+@media (min-width: 768px) {
+  .post .profile.float-right { width: 29%; max-width: 270px; margin: .15rem 0 1.25rem 1.65rem; }
+  .post .profile.float-left { width: 29%; max-width: 270px; margin: .15rem 1.65rem 1.25rem 0; }
+}
+.post .profile figure { margin-bottom: .55rem; }
+.post .profile img { box-shadow: none !important; border: 1px solid var(--global-divider-color); }
+.post-header .desc { margin-bottom: .45rem; }
+.title-affiliations { line-height: 1.55; overflow-wrap: anywhere; }
+.diagram-open { display: block; border-radius: 5px; cursor: zoom-in; }
+.diagram-open img { max-width: 100%; }
+.diagram-hint { display: inline-block; margin-top: .3rem; font-size: .85rem; color: var(--global-theme-color); }
+.edil-overview figcaption a.diagram-hint { display: inline-block; border: 0; background: transparent; }
+.teaching-intro { margin: 0 0 1.5rem; }
+.post article .teaching-intro h2 { margin-top: 0; font-size: clamp(1.35rem, 3vw, 1.8rem); }
+.teaching-intro p:last-child { margin-bottom: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .advisory-grid > div, .research-domains > div, .teaching-course, .diagram-open img {
+    transition: border-color .18s ease, box-shadow .18s ease;
+  }
+  .advisory-grid > div:hover, .research-domains > div:hover, .teaching-course:hover, .diagram-open:hover img {
+    border-color: var(--global-theme-color);
+    box-shadow: 0 3px 12px rgba(0,0,0,.14);
+  }
+  #navbar .nav-link:hover { border-bottom-color: var(--global-theme-color); }
+}
+.diagram-dialog {
+  position: fixed; inset: 0; margin: auto; padding: 0;
+  width: min(96vw, 1440px); max-width: 96vw; max-height: 92vh;
+  border: 1px solid var(--global-divider-color); border-radius: 8px;
+  background: var(--global-card-bg-color); color: var(--global-text-color);
+}
+.diagram-dialog::backdrop { background: rgba(5, 12, 22, .9); }
+.diagram-dialog[open] { display: flex; flex-direction: column; }
+.diagram-toolbar { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; padding: .65rem .85rem; }
+.diagram-toolbar strong { flex: 1 1 12rem; font-size: .95rem; }
+.diagram-toolbar button, .diagram-toolbar a {
+  padding: .45rem .7rem; border: 1px solid var(--global-divider-color); border-radius: 4px;
+  background: var(--global-bg-color); color: var(--global-text-color); font: inherit; font-size: .9rem;
+}
+.diagram-toolbar button { cursor: pointer; }
+.diagram-viewport { overflow: auto; min-height: 0; padding: .6rem; background: #fff; overscroll-behavior: contain; }
+.diagram-viewport img { display: block; width: 100%; height: auto; max-height: 74vh; object-fit: contain; margin: auto; }
+.diagram-viewport.is-expanded img { width: 160%; min-width: 1000px; max-width: none; max-height: none; }
+@media (max-width: 767px) {
+  .post .profile.float-right, .post .profile.float-left { float: none !important; width: 100%; max-width: 100%; margin: 0 auto 1.25rem; }
+  .post .profile figure { max-width: 15.5rem; margin-inline: auto; }
+  .post .profile .more-info { text-align: center; }
+  .post-title:has(.post-title-zh) { white-space: normal; overflow-wrap: anywhere; }
+  .post-title-en, .post-title-zh { white-space: normal; }
+  .post article .advisory-callout, .post article .research-note { margin-top: 1.35rem; padding: 1rem; }
+  .advisory-grid, .image-band { margin-block: 1.15rem; }
+  .teaching-list { gap: 1rem; }
+  .teaching-course, .research-domains > div { padding: .95rem; min-width: 0; }
+  .research-paper, .research-figure, .course-meta > div { min-width: 0; overflow-wrap: anywhere; }
+  .course-meta { gap: .7rem; margin-block: .9rem; }
+  .course-meta > div { padding: .8rem; }
+  .post article p, .post article li { overflow-wrap: break-word; }
+  .diagram-dialog { max-height: 90vh; }
+  .diagram-toolbar { padding: .5rem; gap: .4rem; }
+  .diagram-toolbar button, .diagram-toolbar a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .advisory-grid > div, .research-domains > div, .teaching-course, .diagram-open img { transition: none; }
+}
