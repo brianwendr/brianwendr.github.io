@@ -2,10 +2,36 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Courses and teaching materials.
+description: Teaching philosophy, undergraduate research mentorship, courses and teaching materials.
 nav: true
 nav_order: 5
 ---
+
+<section class="teaching-course teaching-intro">
+  <p class="course-label">Teaching and Learning</p>
+  <h2>Teaching Philosophy</h2>
+  <p>
+    My teaching connects analytical thinking with real business and technology decisions.
+    I encourage students to define problems clearly, examine evidence critically, select
+    appropriate methods, and communicate their conclusions and limitations. Through cases,
+    hands-on analysis, and project-based learning, students develop both practical skills
+    and the ability to exercise independent judgement.
+  </p>
+  <h2>Undergraduate Research Mentorship</h2>
+  <p>
+    Students interested in exploring research beyond coursework may discuss self-directed
+    projects in data analytics, decision science, applied optimisation, and related areas.
+    My approach is to guide problem formulation, research design, analysis, and academic
+    writing while keeping students responsible for their own work and contributions.
+    A research report or portfolio piece can be a meaningful outcome; publication is an
+    optional next step when the work warrants it.
+  </p>
+  <p>
+    Mentorship is voluntary, separate from course assessment, and subject to availability
+    and applicable university requirements. See the <a href="{{ '/research/' | relative_url }}">Research Lab</a>
+    for research interests and potential collaboration topics.
+  </p>
+</section>
 
 <div class="teaching-list">
   <section class="teaching-course">
