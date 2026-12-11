@@ -23,6 +23,27 @@ layout: default
           <div>{{ line }}</div>
         {% endfor %}
       </div>
+      <script>
+        (function () {
+          var group = document.currentScript.previousElementSibling;
+          var mobile = window.matchMedia('(max-width: 767px)');
+          function fitAffiliations() {
+            group.style.removeProperty('font-size');
+            if (!mobile.matches || !group.clientWidth) return;
+            var size = parseFloat(getComputedStyle(group).fontSize);
+            var widest = 0;
+            Array.prototype.forEach.call(group.children, function (line) {
+              widest = Math.max(widest, line.scrollWidth);
+            });
+            if (widest > group.clientWidth) {
+              group.style.fontSize = (size * (group.clientWidth - 2) / widest) + 'px';
+            }
+          }
+          fitAffiliations();
+          window.addEventListener('resize', fitAffiliations);
+          if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAffiliations);
+        })();
+      </script>
     {% endif %}
   </header>
 

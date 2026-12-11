@@ -803,7 +803,8 @@ footer.sticky-bottom {
 .diagram-viewport img { display: block; width: 100%; height: auto; max-height: 74vh; object-fit: contain; margin: auto; }
 .diagram-viewport.is-expanded img { width: 160%; min-width: 1000px; max-width: none; max-height: none; }
 @media (max-width: 767px) {
-  .post-header .title-affiliations { font-size: clamp(0.8125rem, 3.2vw, 0.875rem); }
+  .post-header .title-affiliations { font-size: clamp(0.8125rem, 3.2vw, 0.875rem); letter-spacing: -.01em; }
+  .post-header .title-affiliations > div { white-space: nowrap; overflow-wrap: normal; }
   .post-title:has(.post-title-zh) { white-space: normal; overflow-wrap: anywhere; }
   .post-title-en, .post-title-zh { white-space: normal; }
   .post article .advisory-callout, .post article .research-note { margin-top: 1.35rem; padding: 1rem; }
